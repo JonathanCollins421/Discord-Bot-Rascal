@@ -1,4 +1,4 @@
-#Discord-Bot-Rascal
+##Discord-Bot-Rascal
 
 A simple Python Discord bot with a couple of party functions and a basic point system.
 
